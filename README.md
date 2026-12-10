@@ -115,16 +115,20 @@ A personal automation system that collects remote job opportunities, filters rel
 
 ---
 
-## 📊 GitHub Analytics
+## 🔨 Currently Building
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaselMia282&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Rasel's GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaselMia282&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+- **MediMart:** multi-vendor medicine marketplace (auth, catalog, vendor workflows)
+- **JobPilot AI:** automated remote job discovery with Telegram alerts
+- **Nestora:** housing & roommate matching platform, backend development
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RaselMia282&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats"/>
-</p>
+---
+
+## 🧭 Engineering Principles
+
+- Design the database schema before writing endpoints
+- Validate every input at the API boundary
+- Keep modules small, typed and testable
+- Ship early, refactor with a reason
 
 ---
 
@@ -137,6 +141,18 @@ A personal automation system that collects remote job opportunities, filters rel
 | Networking          | HTTP, TCP/IP, Network Fundamentals       |
 | AI Engineering      | LLMs, Agentic AI, AI Integrations        |
 | Cloud & DevOps      | Docker, AWS Fundamentals                 |
+
+---
+
+## 🤝 Open To
+
+Full Stack Developer roles · Freelance web projects · Remote opportunities
+
+<p align="left">
+  <a href="https://github.com/RaselMia282">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
